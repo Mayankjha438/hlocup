@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap');
+:root{--cream:#FFF9EF;--cream-2:#FBEED8;--paper:#FFFDF8;--ink:#3B2413;--brown:#7A4A21;--biscuit:#C98A4B;--biscuit-soft:#E8C08A;--line:#EBD9BE;--accent:#A85B1E}
+html{scroll-behavior:smooth}body{background:var(--cream);color:var(--ink);font-family:'DM Sans',system-ui,sans-serif}
+.font-display{font-family:'Fraunces',Georgia,serif}
+@keyframes riseIn{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
+@keyframes popIn{0%{opacity:0;transform:scale(.82) rotate(-4deg)}70%{transform:scale(1.04) rotate(1deg)}100%{opacity:1;transform:none}}
+@keyframes floaty{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-16px) rotate(1.2deg)}}
+@keyframes floatSmall{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes steamUp{0%{opacity:0;transform:translateY(8px)}35%{opacity:.85}100%{opacity:0;transform:translateY(-26px)}}
+@keyframes spinSlow{to{transform:rotate(360deg)}}
+@keyframes pulseRing{0%{box-shadow:0 0 0 0 rgba(168,91,30,.35)}100%{box-shadow:0 0 0 16px rgba(168,91,30,0)}}
+.anim-rise{animation:riseIn .9s cubic-bezier(.22,1,.36,1) both}.anim-pop{animation:popIn 1s cubic-bezier(.22,1,.36,1) both}
+.anim-float{animation:floaty 5.5s ease-in-out infinite}.anim-float-small{animation:floatSmall 4.5s ease-in-out infinite}
+.anim-spin-slow{animation:spinSlow 18s linear infinite}.pulse-ring{animation:pulseRing 1.8s ease-out infinite}
+.steam path{animation:steamUp 2.8s ease-in-out infinite}.steam path:nth-child(2){animation-delay:.7s}.steam path:nth-child(3){animation-delay:1.35s}
+.reveal{opacity:0;transform:translateY(36px);transition:all .85s cubic-bezier(.22,1,.36,1)}.reveal.is-visible{opacity:1;transform:none}
